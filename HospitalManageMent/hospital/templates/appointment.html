@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <title>Book Appointment</title>
+
+    </head>
+    <boady>
+        <h1>Book your Appointment</h1>
+        <form method="post">
+            {% csrf_token %}
+            <lable>patient name</lable>
+            <input type="text"name="name"
+             placeholder="Enter your name">
+            <br></br>
+            <lable>Age</lable>
+            <input type="number" name="age"
+            placeholder="Enter your age">
+            <br></br>
+            <lable>phone number</lable>
+            <input type="tel" name="phone"
+             placeholder="Enter your phone number">
+            <br></br>
+             <lable>Appointment Date</lable>
+            <input type="date" name="date">
+            <br></br>
+             <lable>Department:</lable>
+            <select name="department">
+                <option>General</option>
+                <option>Cardiology</option>
+                <option>Dental</option>
+                <option>Orthopedic</option>
+            </select>
+            <br></br>
+
+            <button type="submit">submit</button>
+             
+        </form>
+        {% if submitted %}
+          <h2>Appontment Submitted Successfully!</h2>
+          <p>patient name:{{name}}</p>
+          <p>age:{{age}}</p>
+          <p>phone:{{phone}}</p>
+          <p>Dapartment:{{Department}}</p>
+          {% endif %}
+    </boady>
+</html>

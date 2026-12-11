@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Care Hospital</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f8ff;
+        }
+
+        nav {
+            background: #087f8c;
+            padding: 18px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe082;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(
+                rgba(220, 245, 250, 0.9),
+                rgba(220, 245, 250, 0.9)
+            );
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #123b50;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            color: #087f8c;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            background: #087f8c;
+            color: white;
+            padding: 13px 22px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #04545d;
+        }
+
+        footer {
+            background: #123b50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>City Care Hospital</h2>
+
+    <div>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'login' %}">Login</a>
+        <a href="{% url 'register' %}">Patient Registration</a>
+        <a href="{% url 'appointment' %}">Book Appointment</a>
+        <a href="/admin/">Admin Login</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <h1>Welcome to City Care Hospital</h1>
+
+    <h2>Your Health, Our Priority</h2>
+
+    <p>We provide quality healthcare services.</p>
+
+    <div class="buttons">
+
+        <a href="{% url 'login' %}" class="btn">
+            Patient Login
+        </a>
+
+        <a href="{% url 'register' %}" class="btn">
+            Patient Registration
+        </a>
+
+        <a href="{% url 'appointment' %}" class="btn">
+            Book Appointment
+        </a>
+
+        <a href="/admin/" class="btn">
+            Admin Login
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 City Care Hospital | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+
+
